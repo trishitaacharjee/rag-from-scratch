@@ -1,0 +1,86 @@
+ACME CLOUD TECHNOLOGIES INC.
+EMPLOYEE HANDBOOK: LEAVE, REMOTE WORK & IT SECURITY POLICY
+Document ID: POL-HR-IT-2026-v3.2
+Effective Date: January 1, 2026
+Owner: People Operations & Information Security
+
+======================================================================
+SECTION 1: PAID TIME OFF (PTO) AND LEAVE POLICY
+======================================================================
+
+1.1 Annual Vacation / Paid Time Off (PTO)
+Full-time employees accrue 20 business days (160 hours) of Paid Time Off per calendar year, accrued bi-weekly. Employees with 5 or more years of continuous tenure accrue 25 business days (200 hours) per calendar year.
+- Carryover Limit: Up to 5 unused PTO days (40 hours) may be carried over into the next calendar year. Any balance above 5 days expires on December 31 unless prohibited by local labor law.
+- Approval Notice: Requests for 1 to 3 consecutive days require manager approval at least 5 business days in advance. Requests for 4 or more consecutive days require at least 15 business days advance notice.
+- Manager SLA: Managers must approve or decline PTO requests within 3 business days of submission in Workday.
+
+1.2 Sick and Wellness Leave
+All full-time and part-time employees receive 10 paid sick days (80 hours) annually, front-loaded on January 1. Sick leave may be used for personal illness, medical appointments, mental health recovery, or caring for an immediate family member. A physician's note is only required for absences exceeding 3 consecutive working days. Unused sick leave does not carry over and is not paid out upon separation.
+
+1.3 Parental Leave
+Primary and secondary caregivers (including birth, adoption, and foster placement) are eligible for 16 weeks of 100% paid parental leave after 90 days of employment. Parental leave may be taken continuously or intermittently within 12 months of the qualifying event, with HR coordination at least 30 days prior to leave start.
+
+1.4 Bereavement and Jury Duty Leave
+Employees are granted up to 5 paid days of bereavement leave for the loss of an immediate family member (spouse, partner, child, parent, sibling, grandparent) and 2 paid days for extended family. Paid jury duty leave is provided for up to 10 business days per year with official court documentation.
+
+1.5 Company Holidays
+Acme Cloud Technologies observes 11 paid public holidays per year plus a winter company recharge shutdown from December 26 through December 31.
+
+======================================================================
+SECTION 2: REMOTE AND HYBRID WORK POLICY
+======================================================================
+
+2.1 Work Model and Hybrid Schedule
+Acme operates a Hybrid-First model for employees residing within 50 kilometers (31 miles) of an Acme hub office (San Francisco, New York, Austin, London, or Bengaluru):
+- In-Office Expectations: Hybrid employees are expected to work on-site Tuesday through Thursday (3 days/week) and may work remotely on Mondays and Fridays.
+- Fully Remote Roles: Designated remote roles do not have a weekly in-office requirement but must attend the annual all-company summit (travel fully covered by Acme).
+
+2.2 Core Collaboration Hours
+Regardless of work location, all team members must maintain availability during their team's Core Collaboration Hours: 10:00 AM to 3:00 PM in their assigned hub time zone. Asynchronous communication via Slack and Linear is encouraged outside core hours.
+
+2.3 Home Office Equipment and Stipend
+- Laptop & Peripherals: IT provides a standard company-managed laptop (MacBook Pro or ThinkPad), one 27-inch external monitor, and a USB-C dock upon onboarding.
+- Home Office Stipend: New full-time employees receive a one-time $750 USD ergonomic home office stipend (reimbursed via Expensify within 90 days of start date) for a desk, ergonomic chair, lighting, or headset.
+- Monthly Connectivity Allowance: Remote and hybrid employees may expense up to $60 USD per month toward high-speed home internet.
+
+2.4 Temporary International Work ("Workations")
+Full-time employees in good standing may work remotely from an approved international location for up to 15 business days per calendar year. Requests must be submitted to People Ops and InfoSec at least 21 days in advance to verify tax, export-control, and data-residency compliance. Working from embargoed or high-risk jurisdictions is strictly prohibited.
+
+======================================================================
+SECTION 3: IT SECURITY AND ACCEPTABLE USE POLICY
+======================================================================
+
+3.1 Authentication and Access Control
+- Multi-Factor Authentication (MFA): Phishing-resistant MFA (hardware security key or Okta FastPass) is mandatory for all corporate SSO, email, cloud consoles (AWS/GCP), and source-code repositories (GitHub). SMS-based OTP is prohibited for engineering and finance accounts.
+- Password Policy: Employees must use the company-provided password manager (1Password) with unique, randomly generated passwords of at least 16 characters for every service. Password reuse across corporate and personal accounts is strictly forbidden.
+- Screen Lock: Workstations must automatically lock after 5 minutes of inactivity.
+
+3.2 Device Security and Network Rules
+- Encryption & MDM: All corporate laptops must run full-disk encryption (FileVault on macOS, BitLocker on Windows) and active Mobile Device Management (Kandji/Intune).
+- Public Wi-Fi & VPN: Connecting to public or untrusted Wi-Fi networks (airports, cafes, hotels) without activating the corporate WireGuard VPN is prohibited.
+- BYOD Restrictions: Personal devices may only access corporate Slack and email if enrolled in Mobile Application Management (MAM). Downloading Confidential or Restricted files onto personal devices is prohibited.
+- Removable Media: USB flash drives and unencrypted external storage devices are disabled by policy on corporate endpoints.
+
+3.3 Data Classification and Handling
+All company data is categorized into four tiers:
+1. Public: Marketing materials, public blog posts, published API docs.
+2. Internal: Internal wikis, org charts, non-sensitive sprint plans. Must not be shared externally without NDA.
+3. Confidential: Customer contracts, employee PII, financial forecasts, proprietary source code. Must be encrypted in transit (TLS 1.3) and at rest (AES-256).
+4. Restricted: Production database credentials, encryption keys, SOC2 audit evidence, unredacted health/payment records. Access requires JIT (Just-In-Time) approval and expires after 4 hours.
+
+3.4 Generative AI and LLM Usage Guidelines
+- Approved Tools: Only enterprise-licensed AI assistants with Zero Data Retention (ZDR) agreements (approved via IT Service Desk) may be used for engineering or business workflows.
+- Prohibited Input: Employees must NEVER paste Confidential or Restricted data—including customer PII, API secrets, private keys, or unreleased financial figures—into unapproved public AI chatbots.
+
+3.5 Security Incident Reporting
+Any suspected phishing attempt, lost or stolen device, unauthorized access, or accidental data exposure must be reported to the Security Operations Center (SOC) via the #security-incidents Slack channel or security@acmecloud.example within 2 hours of discovery. Employees will never be penalized for good-faith prompt reporting of potential incidents.
+
+======================================================================
+SECTION 4: PROFESSIONAL DEVELOPMENT AND EXPENSE REIMBURSEMENT
+======================================================================
+
+4.1 Learning & Development (L&D) Budget
+Full-time employees receive an annual L&D stipend of $1,500 USD per calendar year for job-related books, certifications, online courses, and technical conferences. Expenses exceeding $500 require pre-approval from the employee's direct manager.
+
+4.2 Expense Submission Window
+All business travel, internet, and L&D receipts must be submitted in Expensify within 30 calendar days of the transaction date. Receipts submitted after 60 days will not be reimbursed.

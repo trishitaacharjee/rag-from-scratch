@@ -1,0 +1,26 @@
+# Secrets & Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Testing & Caching
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
